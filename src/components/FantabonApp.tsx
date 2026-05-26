@@ -15,7 +15,8 @@ import {
   Zap,
   Flame,
   UserCheck,
-  AlertCircle
+  AlertCircle,
+  ExternalLink
 } from 'lucide-react';
 import { FantabonPlayer, FantabonTeam } from '../types';
 
@@ -185,6 +186,30 @@ export default function FantabonApp() {
       {/* Main app body */}
       <div className="flex-1 overflow-y-auto px-4 pb-16 pt-2 bg-gradient-to-b from-slate-950 to-slate-900">
         
+        {/* LIVE PLATFORM BANNER */}
+        <a 
+          href="https://fantabon.ziodanworkshop.org" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          className="block mx-0.5 mb-4 bg-gradient-to-r from-violet-650/20 to-indigo-650/20 hover:from-violet-600/40 hover:to-indigo-600/40 border border-violet-500/30 hover:border-violet-500/50 py-2 px-3 rounded-xl text-white transition-all duration-300 shadow-md shadow-violet-950/40 group cursor-pointer"
+        >
+          <div className="flex items-center justify-between">
+            <span className="flex items-center gap-1.5 text-[9px] font-bold text-violet-300 group-hover:text-white transition-colors">
+              <span className="relative flex h-1.5 w-1.5">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
+              </span>
+              App Live in Produzione
+            </span>
+            <span className="text-[9px] bg-violet-500/20 hover:bg-violet-500/30 border border-violet-500/30 group-hover:border-violet-400/40 px-1.5 py-0.5 rounded-md flex items-center gap-0.5 tracking-wide transition-all font-semibold">
+              Apri <ExternalLink className="w-2.5 h-2.5 inline" />
+            </span>
+          </div>
+          <span className="block text-[8px] text-slate-400 mt-1 font-medium font-sans leading-normal group-hover:text-slate-350 transition-colors">
+            Clicca per accedere alla piattaforma reale su fantabon.ziodanworkshop.org
+          </span>
+        </a>
+
         {/* APP HEADER */}
         <div className="flex items-center justify-between mt-2 mb-4">
           <div>

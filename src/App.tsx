@@ -144,8 +144,8 @@ export default function App() {
       a: "I prezzi sono formulati sulla base della quantità di materiale utilizzato (in grammi), il tempo stimato di stampa, la precisione richiesta e il tipo di polimero (PLA, resina ultra-fine o materiali ultra-resistenti PA-CF). Forniamo sempre un preventivo dettagliato e trasparente dopo aver esaminato il file .STL o .STEP."
     },
     {
-      q: "Cos'è esattamente l'app 'Fantabon' presente sul sito?",
-      a: "Fantabon è un progetto nato all'interno del laboratorio che unisce la competenza dello sviluppo software alla passione per l'intrateenimento sportivo. È un'applicazione gestionale per il Fantacalcio creata per automatizzare il caricamento dei dati delle performance, i calcoli e gli scambi della nostra lega privata, eliminando i vecchi fogli di calcolo manuali e rendendo l'esperienza di gioco interattiva, veloce ed entusiasmante."
+      q: "Cos'è esattamente l'app 'FantaBon'?",
+      a: "FantaBon è una piattaforma web reale creata nel nostro laboratorio per automatizzare il caricamento dei dati delle performance, i calcoli e gli scambi della nostra lega privata di Fantacalcio, eliminando i vecchi fogli Excel manuali. Oggi il progetto è cresciuto ed è una piattaforma di produzione completa e attiva, accessibile da qualsiasi browser all'indirizzo fantabon.ziodanworkshop.org."
     },
     {
       q: "Posso commissionare un'app personalizzata o un'automazione Excel?",
@@ -345,49 +345,57 @@ export default function App() {
       </AnimatePresence>
 
       {/* FANTABON SHOWCASE SECTION */}
-      <section id="fantabon" className="py-16 md:py-24 bg-slate-100/50 dark:bg-slate-900/20 border-y border-slate-150 dark:border-slate-900/60 z-10 scroll-mt-6">
-        <div className="max-w-6xl mx-auto px-4">
+      <section id="fantabon" className="py-20 md:py-28 bg-slate-100/50 dark:bg-slate-900/20 border-y border-slate-150 dark:border-slate-900/60 z-10 scroll-mt-6 relative overflow-hidden">
+        {/* Glassmorphic background glows */}
+        <div className="absolute top-1/4 right-0 w-80 h-80 bg-violet-650/8 dark:bg-violet-600/4 blur-3xl rounded-full pointer-events-none z-0"></div>
+        <div className="absolute bottom-1/4 left-0 w-80 h-80 bg-indigo-650/8 dark:bg-indigo-600/4 blur-3xl rounded-full pointer-events-none z-0"></div>
+        
+        <div className="max-w-6xl mx-auto px-4 relative z-10">
           
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             
             {/* Left Copy Column */}
             <div className="lg:col-span-7 space-y-6">
               
-              <div className="inline-flex items-center gap-1 bg-violet-100 dark:bg-violet-950/40 border border-violet-200/50 dark:border-violet-900/30 px-2.5 py-1 rounded-full text-[10px] font-bold text-violet-600 dark:text-violet-400 uppercase tracking-wider">
-                Sperimentale • ZW Entertainment
+              <div className="inline-flex items-center gap-1.5 bg-violet-100 dark:bg-violet-950/40 border border-violet-200/50 dark:border-violet-900/30 px-3 py-1 rounded-full text-[10px] font-bold text-violet-600 dark:text-violet-400 uppercase tracking-wider shadow-xs select-none">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
+                </span>
+                Piattaforma Live • ZW Entertainment
               </div>
 
               <h2 className="text-3xl md:text-5xl font-display font-black text-slate-950 dark:text-white tracking-tight leading-[1.1]">
-                Il connubio perfetto tra codice e tempo libero
+                FantaBon: La Rivoluzione del Nostro <span className="bg-gradient-to-r from-violet-600 to-indigo-600 dark:from-violet-400 dark:to-indigo-400 bg-clip-text text-transparent">Fantacalcio</span>
               </h2>
 
               <p className="text-sm md:text-base text-slate-550 dark:text-slate-350 leading-relaxed font-sans">
-                FantaBon nasce dalla voglia del laboratorio di innovare nel campo dell'intrattenimento sportivo locale. Abbiamo preso le fatiche del Fantacalcio classico delle domeniche e le abbiamo eliminate costruendo strumenti software automatizzati ad-hoc.
+                FantaBon è l'applicazione gestionale ufficiale creata per automatizzare, analizzare e rendere dinamica la nostra lega privata. Unendo la passione calcistica alle moderne tecnologie di sviluppo software del laboratorio, elimina i vecchi fogli di calcolo manuali introducendo elaborazioni e calcoli statistici in tempo reale.
               </p>
 
               {/* Bullet features */}
               <div className="space-y-4 pt-2">
                 
                 <div className="flex gap-3">
-                  <div className="w-10 h-10 shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl flex items-center justify-center text-violet-500 shadow-sm">
+                  <div className="w-10 h-10 shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl flex items-center justify-center text-violet-500 shadow-sm shadow-slate-100 dark:shadow-none">
                     <Layers className="w-4.5 h-4.5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-slate-950 dark:text-white font-display">Excel & Python Data Engine</h4>
-                    <p className="text-xs text-slate-550 dark:text-slate-400 mt-0.5 leading-normal">
-                      Algoritmi custom che leggono e analizzano flussi di dati in tempo reale estratti dal web, calcolando i voti della giornata ed i bonus/malus all'istante.
+                    <h4 className="text-sm font-bold text-slate-950 dark:text-white font-display">Excel & Python Live Engine</h4>
+                    <p className="text-xs text-slate-550 dark:text-slate-400 mt-0.5 leading-normal font-sans">
+                      Algoritmi custom che elaborano flussi di dati in tempo reale estratti dal web, calcolando i voti della giornata ed i bonus/malus all'istante.
                     </p>
                   </div>
                 </div>
 
                 <div className="flex gap-3">
-                  <div className="w-10 h-10 shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl flex items-center justify-center text-violet-500 shadow-sm">
+                  <div className="w-10 h-10 shrink-0 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl flex items-center justify-center text-violet-500 shadow-sm shadow-slate-100 dark:shadow-none">
                     <Sliders className="w-4.5 h-4.5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-slate-950 dark:text-white font-display">Simulatore di Aste Incorporato</h4>
-                    <p className="text-xs text-slate-550 dark:text-slate-400 mt-0.5 leading-normal">
-                      Per gestire al meglio la rosa e creare scenari strategici per battere i tuoi avversari all'asta col supporto di calcoli di probabilità.
+                    <h4 className="text-sm font-bold text-slate-950 dark:text-white font-display">Dashboard Strategica Completa</h4>
+                    <p className="text-xs text-slate-550 dark:text-slate-400 mt-0.5 leading-normal font-sans">
+                      Gestione delle rose, formazioni live, andamento storico dei punteggi e grafici interattivi accessibili da qualsiasi dispositivo mobile o desktop.
                     </p>
                   </div>
                 </div>
@@ -397,23 +405,25 @@ export default function App() {
               {/* Explora Trigger action button: selects the mock app */}
               <div className="pt-4 flex flex-col sm:flex-row items-center gap-4.5">
                 <a 
-                  href="#contatti"
-                  className="w-full sm:w-auto text-center font-sans bg-violet-600 hover:bg-violet-500 active:scale-95 text-white font-bold py-3 px-6 rounded-2xl text-sm transition-all shadow-md shadow-violet-500/10 flex items-center justify-center gap-1.5"
+                  href="https://fantabon.ziodanworkshop.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto text-center font-sans bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 active:scale-95 text-white font-bold py-3.5 px-8 rounded-2xl text-sm transition-all shadow-lg shadow-violet-500/20 hover:shadow-violet-500/35 flex items-center justify-center gap-2 group cursor-pointer"
                 >
-                  Sviluppa la tua App <ArrowUpRight className="w-4 h-4" />
+                  Entra in FantaBon Live <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
 
                 <button 
                   onClick={() => {
                     const canvasElement = document.getElementById('constellation-bg-canvas');
                     if (canvasElement) {
-                      canvasElement.classList.add('animate-ping');
-                      setTimeout(() => canvasElement.classList.remove('animate-ping'), 1000);
+                      canvasElement.classList.add('animate-pulse');
+                      setTimeout(() => canvasElement.classList.remove('animate-pulse'), 1000);
                     }
                   }}
-                  className="w-full sm:w-auto text-center font-sans text-xs text-slate-500 dark:text-slate-400 hover:text-violet-500 dark:hover:text-violet-400 font-bold flex items-center justify-center gap-1 py-2 cursor-pointer"
+                  className="w-full sm:w-auto text-center font-sans text-xs text-slate-500 dark:text-slate-400 hover:text-violet-500 dark:hover:text-violet-400 font-bold flex items-center justify-center gap-1.5 py-2 cursor-pointer transition-colors"
                 >
-                  <Sparkles className="w-3.5 h-3.5 animate-spin" /> Invia impulsi magnetici al layout
+                  <Sparkles className="w-3.5 h-3.5 animate-spin text-violet-500" /> Impulso magnetico al layout
                 </button>
               </div>
 
