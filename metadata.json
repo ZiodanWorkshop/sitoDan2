@@ -1,0 +1,6 @@
+{
+  "name": "Ziodan Workshop",
+  "description": "Il laboratorio creativo dove progettazione tecnologica, sviluppo software e intrattenimento si incontrano per dare vita alle tue idee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
