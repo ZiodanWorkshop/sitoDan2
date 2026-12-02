@@ -1,0 +1,123 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f59898086-960.jpg",
+   "files": [
+    "photo-f59898086-500.jpg",
+    "photo-f59898086-960.jpg"
+   ],
+   "id": "f59898086",
+   "alt": "3-D Printer and PC",
+   "by": "Ochs, J.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:3-D_Printer_and_PC.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f171311429.jpg",
+   "files": [
+    "photo-f171311429-500.jpg",
+    "photo-f171311429-960.jpg",
+    "photo-f171311429.jpg"
+   ],
+   "id": "f171311429",
+   "alt": "Workshop - 23528173540",
+   "by": "3DKreator",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Workshop_-_23528173540.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f10363479.jpg",
+   "files": [
+    "photo-f10363479-500.jpg",
+    "photo-f10363479-960.jpg",
+    "photo-f10363479.jpg"
+   ],
+   "id": "f10363479",
+   "alt": "Turntables and mixer",
+   "by": "Baskoner",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Turntables_and_mixer.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f79587598-960.jpg",
+   "files": [
+    "photo-f79587598-500.jpg",
+    "photo-f79587598-960.jpg"
+   ],
+   "id": "f79587598",
+   "alt": "Taz 6",
+   "by": "Hatem Moushir",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Taz_6.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f134368874.jpg",
+   "files": [
+    "photo-f134368874-500.jpg",
+    "photo-f134368874-960.jpg",
+    "photo-f134368874.jpg"
+   ],
+   "id": "f134368874",
+   "alt": "Screen-python-code-matplotlib-physics-simulation",
+   "by": "MikeRun",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f82433251.jpg",
+   "files": [
+    "photo-f82433251-500.jpg",
+    "photo-f82433251-960.jpg",
+    "photo-f82433251.jpg"
+   ],
+   "id": "f82433251",
+   "alt": "ABS filament spool",
+   "by": "Tatár Lehel",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ABS_filament_spool.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f152075114.jpg",
+   "files": [
+    "photo-f152075114-500.jpg",
+    "photo-f152075114-960.jpg",
+    "photo-f152075114.jpg"
+   ],
+   "id": "f152075114",
+   "alt": "Filament cardboard plastic refill 3",
+   "by": "Suit",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Filament_cardboard_plastic_refill_3.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f81108916.jpg",
+   "files": [
+    "photo-f81108916-500.jpg",
+    "photo-f81108916-960.jpg",
+    "photo-f81108916.jpg"
+   ],
+   "id": "f81108916",
+   "alt": "The Tank - 98 Seat Theater",
+   "by": "Anthony Sertel Dean",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Tank_-_98_Seat_Theater.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
