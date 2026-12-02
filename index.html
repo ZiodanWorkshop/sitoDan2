@@ -1,13 +1,59 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ziodan Workshop | Tecnologia e Creatatività</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="it" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ziodan Workshop: stampa 3D e software su commessa</title>
+<meta name="description" content="Stampa 3D fino a 300 × 300 × 300 mm, programmi su misura e service audio. La scheda parte da un file, da un foglio o da una data.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ziodan Workshop: stampa 3D, software e service audio">
+<meta property="og:description" content="Tre lavori su commessa. Volume di stampa 300 × 300 × 300 mm. Scheda da un file, da un foglio o da una data.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3eee4">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/system.css">
+<link rel="stylesheet" href="/assets/ui/cards.css">
+<link rel="stylesheet" href="/assets/motion/motion.css">
+<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="/assets/layout/layout.css">
+<link rel="stylesheet" href="/assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f3eee4; --p-surface: #e7e0d2; --p-ink: #161410; --p-muted: #615d57;
+  --p-accent: #b8432a; --p-accent-ink: #f3eee4; --p-action: #b8432a; --p-action-ink: #f3eee4;
+  --p-inv-bg: #161410; --p-inv-surface: #22201c; --p-inv-ink: #f3eee4; --p-inv-muted: #96928b;
+  --p-inv-accent: #b8432a; --p-inv-accent-ink: #f3eee4; --p-inv-action: #b8432a; --p-inv-action-ink: #f3eee4;
+  --font-display: "Hanken Grotesk", system-ui, sans-serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.038em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="/assets/moments/moments.js">
+<link rel="modulepreload" href="/assets/moments/lib.js">
+<link rel="modulepreload" href="/assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: hero split, nav nav-split, close close-photo, footer footer-dark, rhythm dark-band, buttons block, mark arc
+     palette: brand paper #f3eee4, ink #161410, oxide #b8432a. The first workshop palette, flour-terracotta, is the same warm ground and red; brand locks the colours already chosen.
+     type: hanken, the first pairing. moments: word-highlight on #frase. One inverse band on #fantabon. No effect. -->
+<div id="root"></div>
+<nav class="actionbar" aria-label="Azione">
+  <a class="btn btn--primary" href="#scheda">Invia la scheda</a>
+</nav>
+<script type="module" src="/src/main.tsx"></script>
+<script type="module" src="/assets/system.js"></script>
+<script type="module" src="/assets/motion/motion.js"></script>
+<script type="module" src="/assets/layout/layout.js"></script>
+</body>
 </html>
-
